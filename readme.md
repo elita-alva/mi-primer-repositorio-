@@ -1,3 +1,3 @@
-# primer repositorio 
+# mi primer repositorio 
 
-prueba de como funciona 
+esta es una prueba de como funciona mi repositorio 
